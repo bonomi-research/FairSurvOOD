@@ -2,8 +2,8 @@
 
 FairSurvOOD evaluates survival models under in-distribution (ID) and
 out-of-distribution (OOD) shifts. It reports utility and fairness metrics for
-DeepSurv, DeepHit, and NnetSurv models with plain, oversampling, or protected-
-attribute removal strategies.
+DeepSurv, DeepHit, and NnetSurv models with plain, and fairness strategies 
+(e.g., oversampling, protected-attribute removal).
 
 ## Installation
 
