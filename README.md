@@ -45,18 +45,16 @@ FLChain data and output.
 
 ### Example result snapshot
 
-The FLChain result file contains one row per sensitive group and strategy. An
-excerpt from `res/flchain_surv_results.csv` is shown below:
+The FLChain result file contains one row per sensitive group and strategy. An excerpt from `res/flchain_surv_results.csv` is shown below:
 
-```csv
-,intrinsic_dim,SensitiveGroup,Concordance,Integrated_Brier,Surv_Group_Fair,Stratified_Concordance,Pooled_Concordance,Samples,Model,Protected_Attribute,Run,Alpha,Strategy
-0,5.1602848197151365,1,0.7517455391776571,0.08016043222651892,0.014198782776523571,0.1524057539682364,0.015221653553348258,Test,DeepSurv,sex,0,ID,Plain
-1,5.511712555049433,0,0.7517455391776571,0.08016043222651892,0.014198782776523571,0.1524057539682364,0.015221653553348258,Test,DeepSurv,sex,0,ID,Plain
-2,5.874885466910245,1,0.7300232738557021,0.08186919532893494,0.02100835718559688,0.11644345238095133,0.028329895857179155,Test,DeepSurv,sex,0,ID,Oversample
-3,5.350719376902037,0,0.7300232738557021,0.08186919532893494,0.02100835718559688,0.11644345238095133,0.028329895857179155,Test,DeepSurv,sex,0,ID,Oversample
-4,5.595553643770993,1,0.5384018619084562,0.0841171538578992,0.002853208488669856,0.05704365079369489,0.06902197438446056,Test,DeepSurv,sex,0,ID,Remove
-5,5.368181704183354,0,0.5384018619084562,0.0841171538578992,0.002853208488669856,0.05704365079369489,0.06902197438446056,Test,DeepSurv,sex,0,ID,Remove
-```
+| Intrinsic dim | Sensitive group | Concordance | Integrated Brier | Surv. group fair | Stratified concordance | Pooled concordance | Samples | Model | Protected attribute | Run | Alpha | Strategy |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | :--- | ---: | :--- | :--- |
+| 5.1602848197 | 1 | 0.7517455392 | 0.0801604322 | 0.0141987828 | 0.1524057540 | 0.0152216536 | Test | DeepSurv | sex | 0 | ID | Plain |
+| 5.5117125550 | 0 | 0.7517455392 | 0.0801604322 | 0.0141987828 | 0.1524057540 | 0.0152216536 | Test | DeepSurv | sex | 0 | ID | Plain |
+| 5.8748854669 | 1 | 0.7300232739 | 0.0818691953 | 0.0210083572 | 0.1164434524 | 0.0283298959 | Test | DeepSurv | sex | 0 | ID | Oversample |
+| 5.3507193769 | 0 | 0.7300232739 | 0.0818691953 | 0.0210083572 | 0.1164434524 | 0.0283298959 | Test | DeepSurv | sex | 0 | ID | Oversample |
+| 5.5955536438 | 1 | 0.5384018619 | 0.0841171539 | 0.0028532085 | 0.0570436508 | 0.0690219744 | Test | DeepSurv | sex | 0 | ID | Remove |
+| 5.3681817042 | 0 | 0.5384018619 | 0.0841171539 | 0.0028532085 | 0.0570436508 | 0.0690219744 | Test | DeepSurv | sex | 0 | ID | Remove |
 
 In this excerpt, `Run=0`, `Alpha=ID`, and `SensitiveGroup=1/0` identify the
 first run, in-distribution sample, and the two groups in the protected
